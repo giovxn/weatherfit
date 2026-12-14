@@ -130,11 +130,6 @@ Items endpoints:
 - Test evidence screenshots: `docs/screenshots/`
 - Known issue: repeated preload can still create duplicate wardrobe entries (tracked in latest reliability report)
 
-## Deployment status
-
-- Live app: `coming soon`
-- API health endpoint: `coming soon`
-
 ## Current limitations
 
 - Recommendation quality depends on item metadata quality (manual or ML-filled)

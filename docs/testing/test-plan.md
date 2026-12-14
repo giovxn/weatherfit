@@ -15,8 +15,8 @@ This document defines the manual reliability checks for WeatherFit before releas
 - Cross-browser matrix beyond the primary browser used for demo/release
 
 ## Test Environment
-- OS: macOS (record exact version in report)
-- Browser: Chrome (record version in report)
+- OS: macOS Apple M2
+- Browser: Brave 1.89.145 (Official Build) (arm64) 
 - Frontend: `http://localhost:3000`
 - Backend: `http://localhost:8001`
 - Database: Local PostgreSQL
